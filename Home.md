@@ -20,9 +20,20 @@ This is a custom design done using [EasyEDA tool](https://pro.easyeda.com/)
 
 *WIP*
 
+## Issues
+
+The gate component **_U36_** is incorrect, instead of being an **AND** gate, it has a **NAND** gate. therefore:
+- The dip switch 5 must be set in **On**
+- The _reley5_ must be cinfigured as _activeLow_ 
+    - ``iRelays.addRelay(RELAY5_PIN, true, false, true);`` second parameter in _true_.
+
 ## Reworks
 
 Yeah, some mistakes due we didn't review before sending the design to manufacture. So some reworks are required.
+
+- IO pin to control Relay5 changed from _IO0_ to _IO2_
+  ![rework1](./images/rework_io0_to_io2.png)
+
 
 *WIP*
 
@@ -34,4 +45,10 @@ Yeah, some mistakes due we didn't review before sending the design to manufactur
 - Real Time Clock (RTC) DS1307 module [Link](https://es.aliexpress.com/item/1005003750606506.html?spm=a2g0o.productlist.main.6.31172aa5EMLDnO&algo_pvid=e1e60230-dca6-4459-896a-012efdacc09d&algo_exp_id=e1e60230-dca6-4459-896a-012efdacc09d-5&pdp_ext_f=%7B%22order%22%3A%227%22%2C%22eval%22%3A%221%22%7D&pdp_npi=4%40dis%21MXN%215.90%215.33%21%21%210.31%210.28%21%402101c59817522705413401667e798a%2112000027036460552%21sea%21MX%21838719893%21X&curPageLogUid=zOvVnusiGGwE&utparam-url=scene%3Asearch%7Cquery_from%3A)
 - Humidity Sensor [Link](https://es.aliexpress.com/item/1005009118365793.html?spm=a2g0o.productlist.main.8.405b52c89ATGf5&aem_p4p_detail=202507111453312461256632331100001638833&algo_pvid=19b344b5-2cdb-4caa-a565-05b124f15070&algo_exp_id=19b344b5-2cdb-4caa-a565-05b124f15070-7&pdp_ext_f=%7B%22order%22%3A%224%22%2C%22eval%22%3A%221%22%7D&pdp_npi=4%40dis%21MXN%2110.01%218.02%21%21%213.77%213.02%21%40210330dd17522708110865741e290f%2112000047979847129%21sea%21MX%21838719893%21X&curPageLogUid=VmXMStBa221W&utparam-url=scene%3Asearch%7Cquery_from%3A&search_p4p_id=202507111453312461256632331100001638833_2)
 - Rain Sensor [Link](https://es.aliexpress.com/item/1005007987689565.html?spm=a2g0o.productlist.main.5.27b4b952kdIteL&algo_pvid=6f0fcee8-8618-4f32-8829-769119029557&algo_exp_id=6f0fcee8-8618-4f32-8829-769119029557-4&pdp_ext_f=%7B%22order%22%3A%221430%22%2C%22eval%22%3A%221%22%2C%22orig_sl_item_id%22%3A%221005007987689565%22%2C%22orig_item_id%22%3A%221005008313970274%22%7D&pdp_npi=4%40dis%21MXN%2150.38%2125.19%21%21%2118.98%219.49%21%402101d9ee17522708536964800eaf6f%2112000043169280087%21sea%21MX%21838719893%21X&curPageLogUid=ZrMhZZDdix9D&utparam-url=scene%3Asearch%7Cquery_from%3A)
-  
+
+
+# Resources
+
+to convert images for TFT display, from JPG to an array
+- [ImageConverter](http://www.rinkydinkelectronics.com/t_imageconverter565.php)
+
