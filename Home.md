@@ -24,7 +24,7 @@ This is a custom design done using [EasyEDA tool](https://pro.easyeda.com/)
 
 The gate component **_U36_** is incorrect, instead of being an **AND** gate, it has a **NAND** gate. therefore:
 - The dip switch 5 must be set in **On**
-- The _reley5_ must be cinfigured as _activeLow_ 
+- The _reley5_ must be configured as _activeLow_ 
     - ``iRelays.addRelay(RELAY5_PIN, true, false, true);`` second parameter in _true_.
 
 ## Reworks
